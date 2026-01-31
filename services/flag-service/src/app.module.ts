@@ -5,6 +5,8 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { MongooseModule } from '@nestjs/mongoose';
 import { RedisModule } from './redis/redis.module';
 import { HealthModule } from './health/health.module';
+import { FlagsModule } from './flags/flags.module';
+import { SdkModule } from './sdk/sdk.module';
 
 @Module({
   imports: [
@@ -17,6 +19,8 @@ import { HealthModule } from './health/health.module';
     }),
     RedisModule,
     HealthModule,
+    FlagsModule,
+    SdkModule,
   ],
   controllers: [AppController],
   providers: [AppService],
